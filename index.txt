@@ -1,3 +1,5 @@
+Test: danh sách TCs của màn Home (Update from VS code)
+Test: danh sách TCs của màn Home (update from Github)
 Test: danh sách TCs của màn Home
 Email: example@sun-asterisk.com
 phone: 0123456789
