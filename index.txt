@@ -1,1 +1,2 @@
-Test: danh sách TCs của màn Home 
+Test: danh sách TCs của màn Home
+Email: example@sun-asterisk.com
