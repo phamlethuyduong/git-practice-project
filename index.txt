@@ -1,1 +1,1 @@
-Test: danh sách TCs của màn Home 
+Test: danh sách TCs của màn Home (update from Github) 
